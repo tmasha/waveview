@@ -2,7 +2,8 @@
 
 Simple waveform analysis tool. Drop an audio file on the window and it shows the
 waveform: **time on the x axis, volume on the y axis**, one lane per channel.
-Think [Spek](https://github.com/alexkay/spek), but a waveform instead of a spectrogram.
+This project was inspired by [Spek](https://github.com/alexkay/spek), but draws a
+waveform instead of a spectrogram.
 
 ![screenshot](docs/screenshot.png)
 
