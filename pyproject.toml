@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "waveview"
+version = "0.1.0"
+description = "Drop an audio file in, get its waveform"
+readme = "README.md"
+license = { text = "GPL-3.0-or-later" }
+requires-python = ">=3.9"
+dependencies = ["PySide6>=6.5", "numpy>=1.24", "soundfile>=0.12"]
+
+[project.gui-scripts]
+waveview = "waveview:main"
+
+[tool.setuptools]
+py-modules = ["waveview"]

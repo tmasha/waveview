@@ -12,15 +12,31 @@ waveform instead of a spectrogram.
   log (dB) scale; the dB scale makes quiet passages easier to see.
 - Reads WAV, FLAC, OGG/Vorbis, Opus, MP3, AIFF and anything else libsndfile supports.
 
+## Install
+
+From this folder:
+
+```bash
+pip install .
+```
+
+That puts a `waveview` command on your PATH. Use `pip install -e .` instead if
+you want edits to `waveview.py` to take effect without reinstalling.
+
 ## Run
 
 ```bash
-pip install -r requirements.txt
+waveview
 ```
 
+opens an empty window to drop a file on, and
+
 ```bash
-python waveview.py [audio-file]
+waveview path/to/song.mp3
 ```
+
+opens straight onto that file. Without installing, `python waveview.py [file]`
+does the same.
 
 | Key      | Action                 |
 |----------|------------------------|
